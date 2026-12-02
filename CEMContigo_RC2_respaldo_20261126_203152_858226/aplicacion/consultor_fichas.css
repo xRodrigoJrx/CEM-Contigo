@@ -1,0 +1,78 @@
+#cem-groq-panel {
+  font-family: "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;
+  color: #17213a;
+}
+#cem-groq-panel .cq-result { padding-top: 22px; }
+#cem-groq-panel .cq-result h3 { font-size: clamp(1.3rem,2.5vw,1.85rem); line-height: 1.2; margin: 5px 0 10px; }
+#cem-groq-panel .cq-kpis div {
+  background: #f9f7fc; border: 1px solid #dbd3e5; border-top: 3px solid #86438b;
+  border-radius: 12px; padding: 12px 14px;
+}
+#cem-groq-panel .cq-card { background: #fff; border-color: #dad5e4; padding: 14px; }
+#cem-groq-panel .cq-tooltip, #cem-groq-panel .cem-data-only-hide { display: none !important; }
+#cem-groq-panel .cq-datos svg, #cem-groq-panel .cq-graph svg { height: auto; }
+#cem-groq-panel .cq-map, #cem-groq-panel .cq-grid aside { background: #fbfafd; }
+#cem-groq-panel .cq-toggle[aria-pressed="true"]::before {
+  content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 8px;
+  border-radius: 50%; background: #f3cdfb; box-shadow: 0 0 8px #f0b9fb;
+}
+.cem-chartbar {
+  display: flex; flex-wrap: wrap; align-items: center;
+  justify-content: space-between; gap: 9px; margin: 0 0 12px;
+}
+.cem-chartbar strong { color: #32213e; font-size: 1rem; }
+.cq-chart .cem-chartbar strong { display: none; }
+.cem-view-buttons { display: flex; padding: 3px; gap: 3px; border-radius: 9px; background: #f1edf6; }
+.cem-view-buttons button {
+  cursor: pointer; border: 0; border-radius: 7px; padding: 6px 11px;
+  background: transparent; color: #563c63; font: 600 .9rem "Segoe UI",system-ui,sans-serif;
+}
+.cem-view-buttons button[aria-pressed="true"] {
+  background: #fff; color: #5a2469; box-shadow: 0 1px 4px #4b315629;
+}
+.cem-table-wrap { overflow-x: auto; }
+.cem-table-wrap input { width: 100%; margin: 0 0 10px; padding: 7px 9px; border: 1px solid #d5cbe0; border-radius: 7px; }
+.cem-table-wrap table { width: 100%; border-collapse: collapse; font-size: .88rem; }
+.cem-table-wrap th, .cem-table-wrap td { padding: 8px; text-align: left; border-bottom: 1px solid #e8e2ee; }
+.cem-table-wrap th { white-space: nowrap; background: #f4eff8; color: #4b2c58; }
+.cem-table-wrap td:nth-child(2) { white-space: nowrap; font-variant-numeric: tabular-nums; font-weight: 650; }
+
+.cem-popup[hidden], .cem-popup-close[hidden] { display: none !important; }
+.cem-popup {
+  position: fixed; z-index: 1200; box-sizing: border-box;
+  width: max-content; max-width: min(315px,calc(100vw - 20px));
+  padding: 12px 16px; border-radius: 15px; border: 1px solid #d7cbe3;
+  background: linear-gradient(145deg,#fff 15%,#f2edf9 100%); color: #25182e;
+  box-shadow: 0 8px 24px #2f1f4538; pointer-events: none;
+  font: 400 .9rem/1.35 "Segoe UI",system-ui,sans-serif; overflow-wrap: anywhere;
+}
+.cem-popup.is-fixed { pointer-events: auto; padding-right: 43px; }
+.cem-popup::after {
+  content: ""; position: absolute; left: calc(var(--cem-arrow) - 6px); width: 12px; height: 12px;
+  background: #f4eff9; transform: rotate(45deg);
+}
+.cem-popup[data-side="above"]::after { bottom: -7px; border-right: 1px solid #d7cbe3; border-bottom: 1px solid #d7cbe3; }
+.cem-popup[data-side="below"]::after { top: -7px; border-left: 1px solid #d7cbe3; border-top: 1px solid #d7cbe3; }
+.cem-popup-value { font-size: 1.22rem; font-weight: 750; margin: 3px 0; color: #5a2368; }
+.cem-popup-details p { margin: 3px 0 0; color: #4b405a; }
+.cem-popup-close {
+  position: absolute; right: 7px; top: 7px; min-width: 30px; min-height: 30px; border: 0;
+  border-radius: 50%; background: #e9dff1; color: #4b2357; font: 700 1.03rem system-ui; cursor: pointer;
+}
+@media (max-width: 480px) {
+  #cem-groq-panel .cq-card, #cem-groq-panel .cq-kpis div { padding: 10px; }
+}
+#cem-groq-panel g[tabindex]:is(:hover,:focus-visible,[aria-pressed="true"]) rect,
+#cem-groq-panel g[tabindex]:is(:hover,:focus-visible,[aria-pressed="true"]) circle { stroke:#391342;stroke-width:2; }
+
+.cem-comparador { padding: 12px; background: #f7f3fa; border: 1px solid #ded3e8; border-radius: 10px; }
+.cem-comparador label { display: grid; gap: 4px; color: #472150; font-weight: 650; max-width: 100%; }
+.cem-comparador select { padding: 7px; background: white; border: 1px solid #d7cae1; border-radius: 7px; max-width: 100%; }
+
+.cem-aclaracion { margin: 12px 0; display: grid; justify-content: start; gap: 9px; }
+.cem-aclaracion div { display: flex; flex-wrap: wrap; gap: 7px; }
+.cem-capacidad { justify-content: start; }
+.cem-capacidad input { width: 12rem; max-width: 100%; }
+
+/* Lectura del resultado */
+#cem-groq-panel figcaption, #cem-groq-panel .cq-how { white-space: pre-line; }

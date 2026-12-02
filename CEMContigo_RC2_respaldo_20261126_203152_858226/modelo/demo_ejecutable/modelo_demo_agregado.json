@@ -1,0 +1,39 @@
+{
+  "model_type": "Ridge demostrativo sobre agregados",
+  "alpha": 1.0,
+  "feature_names": [
+    "intercepto",
+    "tendencia",
+    "mes_seno",
+    "mes_coseno",
+    "rezago_1",
+    "rezago_2",
+    "rezago_3",
+    "rezago_12",
+    "promedio_3"
+  ],
+  "weights": [
+    7819.476590041481,
+    1594.689035766796,
+    19.082757125456755,
+    -459.8248620921471,
+    1203.0946429093158,
+    839.9389016247193,
+    361.8666656814605,
+    748.5853043175658,
+    801.6334034051973
+  ],
+  "training_start": "2021-01-01",
+  "training_end": "2026-09-01",
+  "training_months": 69,
+  "residual_q10": -224.85438086385037,
+  "residual_q90": 1218.6992819712937,
+  "metrics": {
+    "holdout_months": 12,
+    "mae": 789.5521104084379,
+    "rmse": 938.6466325839456,
+    "wape": 0.05333340083479927,
+    "bias": -504.90581582266714
+  },
+  "scope_note": "Modelo demo reproducible; no sustituye al híbrido final del dashboard. Trabaja únicamente con totales mensuales agregados."
+}

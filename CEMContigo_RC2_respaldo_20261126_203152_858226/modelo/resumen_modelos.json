@@ -1,0 +1,53 @@
+{
+  "national": {
+    "selected_model": "Híbrido 40 % Ridge + 60 % estacional",
+    "training_start": "2021-01-01",
+    "last_observed": "2026-10-01",
+    "validation_start": "2023-01-01",
+    "validation_end": "2025-12-01",
+    "validation_months": 36,
+    "validation_protocol": "12 orígenes trimestrales, horizontes de 1 a 3 meses",
+    "ridge_weight": 0.4,
+    "seasonal_weight": 0.6,
+    "selection_period": "2023-01-01 a 2024-12-01",
+    "independent_evaluation_period": "2025-01-01 a 2025-12-01",
+    "weight_candidates": "0.0 a 1.0 en pasos de 0.1",
+    "interval_method": "Cuantil conformal por horizonte, disponible únicamente para pasos 1 a 3",
+    "validated_interval_horizons": [
+      1,
+      2,
+      3
+    ],
+    "long_horizon_uncertainty": "Sin intervalo validado; puntos posteriores etiquetados como exploratorios",
+    "interval_target_coverage": 0.8,
+    "interval_half_width_by_horizon": {
+      "1": 1346.460189933623,
+      "2": 993.0595683567099,
+      "3": 2046.0019963376508
+    },
+    "interval_calibration_coverage_by_horizon": {
+      "1": 0.9166666666666666,
+      "2": 0.9166666666666666,
+      "3": 0.9166666666666666
+    },
+    "interval_holdout_2025_coverage": 1.0,
+    "interval_holdout_2025_coverage_by_horizon": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0
+    },
+    "validation_wmape": 0.05302098234225552,
+    "independent_test_2025_wmape": 0.03425623551230772,
+    "monitoring_2026_wmape": 0.05734294072072054,
+    "observed_2026_jan_sep": 136604,
+    "estimated_2026_total": 181044,
+    "forecast_2027_total": 179909,
+    "forecast_q4_2026": 28114
+  },
+  "department": {
+    "selected_model": "Observado + reparto mensual",
+    "forecast_total_2026": 181044,
+    "interval_method": "Rango orientativo con los extremos mensuales nacionales.",
+    "source": "Cuadro 2.7 de octubre 2026 y participaciones de noviembre y diciembre de 2025"
+  }
+}

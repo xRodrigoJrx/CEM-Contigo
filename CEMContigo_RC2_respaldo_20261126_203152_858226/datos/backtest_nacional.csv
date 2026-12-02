@@ -1,0 +1,109 @@
+﻿scope,origin,date,horizon,model,actual,predicted
+Nacional mensual,2022-12-01,2023-01-01,1,Ridge con rezagos,12555.0,11372.418168475204
+Nacional mensual,2022-12-01,2023-01-01,1,Ensamble estacional 60/40,12555.0,12841.2
+Nacional mensual,2022-12-01,2023-01-01,1,Híbrido 40 % Ridge + 60 % estacional,12555.0,12253.687267390082
+Nacional mensual,2022-12-01,2023-02-01,2,Ridge con rezagos,12379.0,11653.217635775152
+Nacional mensual,2022-12-01,2023-02-01,2,Ensamble estacional 60/40,12379.0,12886.0
+Nacional mensual,2022-12-01,2023-02-01,2,Híbrido 40 % Ridge + 60 % estacional,12379.0,12392.88705431006
+Nacional mensual,2022-12-01,2023-03-01,3,Ridge con rezagos,14135.0,12194.569529360951
+Nacional mensual,2022-12-01,2023-03-01,3,Ensamble estacional 60/40,14135.0,14795.0
+Nacional mensual,2022-12-01,2023-03-01,3,Híbrido 40 % Ridge + 60 % estacional,14135.0,13754.82781174438
+Nacional mensual,2023-03-01,2023-04-01,1,Ridge con rezagos,13375.0,12995.313364105472
+Nacional mensual,2023-03-01,2023-04-01,1,Ensamble estacional 60/40,13375.0,13123.0
+Nacional mensual,2023-03-01,2023-04-01,1,Híbrido 40 % Ridge + 60 % estacional,13375.0,13071.925345642188
+Nacional mensual,2023-03-01,2023-05-01,2,Ridge con rezagos,14632.0,13422.730971271567
+Nacional mensual,2023-03-01,2023-05-01,2,Ensamble estacional 60/40,14632.0,14002.8
+Nacional mensual,2023-03-01,2023-05-01,2,Híbrido 40 % Ridge + 60 % estacional,14632.0,13770.772388508625
+Nacional mensual,2023-03-01,2023-06-01,3,Ridge con rezagos,14769.0,12235.495009155877
+Nacional mensual,2023-03-01,2023-06-01,3,Ensamble estacional 60/40,14769.0,13048.0
+Nacional mensual,2023-03-01,2023-06-01,3,Híbrido 40 % Ridge + 60 % estacional,14769.0,12722.99800366235
+Nacional mensual,2023-06-01,2023-07-01,1,Ridge con rezagos,14437.0,13495.446307352775
+Nacional mensual,2023-06-01,2023-07-01,1,Ensamble estacional 60/40,14437.0,12245.0
+Nacional mensual,2023-06-01,2023-07-01,1,Híbrido 40 % Ridge + 60 % estacional,14437.0,12745.17852294111
+Nacional mensual,2023-06-01,2023-08-01,2,Ridge con rezagos,14999.0,13070.82626614986
+Nacional mensual,2023-06-01,2023-08-01,2,Ensamble estacional 60/40,14999.0,12664.0
+Nacional mensual,2023-06-01,2023-08-01,2,Híbrido 40 % Ridge + 60 % estacional,14999.0,12826.730506459944
+Nacional mensual,2023-06-01,2023-09-01,3,Ridge con rezagos,14751.0,12679.085511375417
+Nacional mensual,2023-06-01,2023-09-01,3,Ensamble estacional 60/40,14751.0,12450.0
+Nacional mensual,2023-06-01,2023-09-01,3,Híbrido 40 % Ridge + 60 % estacional,14751.0,12541.634204550166
+Nacional mensual,2023-09-01,2023-10-01,1,Ridge con rezagos,14769.0,13924.949525165943
+Nacional mensual,2023-09-01,2023-10-01,1,Ensamble estacional 60/40,14769.0,13087.599999999999
+Nacional mensual,2023-09-01,2023-10-01,1,Híbrido 40 % Ridge + 60 % estacional,14769.0,13422.539810066377
+Nacional mensual,2023-09-01,2023-11-01,2,Ridge con rezagos,13680.0,13992.941039819812
+Nacional mensual,2023-09-01,2023-11-01,2,Ensamble estacional 60/40,13680.0,13243.0
+Nacional mensual,2023-09-01,2023-11-01,2,Híbrido 40 % Ridge + 60 % estacional,13680.0,13542.976415927926
+Nacional mensual,2023-09-01,2023-12-01,3,Ridge con rezagos,11832.0,13646.643737464705
+Nacional mensual,2023-09-01,2023-12-01,3,Ensamble estacional 60/40,11832.0,11795.2
+Nacional mensual,2023-09-01,2023-12-01,3,Híbrido 40 % Ridge + 60 % estacional,11832.0,12535.777494985883
+Nacional mensual,2023-12-01,2024-01-01,1,Ridge con rezagos,13640.0,12713.494646110268
+Nacional mensual,2023-12-01,2024-01-01,1,Ensamble estacional 60/40,13640.0,12555.0
+Nacional mensual,2023-12-01,2024-01-01,1,Híbrido 40 % Ridge + 60 % estacional,13640.0,12618.397858444107
+Nacional mensual,2023-12-01,2024-02-01,2,Ridge con rezagos,12911.0,12700.508957147296
+Nacional mensual,2023-12-01,2024-02-01,2,Ensamble estacional 60/40,12911.0,12379.0
+Nacional mensual,2023-12-01,2024-02-01,2,Híbrido 40 % Ridge + 60 % estacional,12911.0,12507.60358285892
+Nacional mensual,2023-12-01,2024-03-01,3,Ridge con rezagos,13009.0,13351.978796494608
+Nacional mensual,2023-12-01,2024-03-01,3,Ensamble estacional 60/40,13009.0,14399.0
+Nacional mensual,2023-12-01,2024-03-01,3,Híbrido 40 % Ridge + 60 % estacional,13009.0,13980.191518597843
+Nacional mensual,2024-03-01,2024-04-01,1,Ridge con rezagos,14766.0,13676.828897545156
+Nacional mensual,2024-03-01,2024-04-01,1,Ensamble estacional 60/40,14766.0,13375.0
+Nacional mensual,2024-03-01,2024-04-01,1,Híbrido 40 % Ridge + 60 % estacional,14766.0,13495.731559018062
+Nacional mensual,2024-03-01,2024-05-01,2,Ridge con rezagos,14296.0,13941.760715120065
+Nacional mensual,2024-03-01,2024-05-01,2,Ensamble estacional 60/40,14296.0,14554.4
+Nacional mensual,2024-03-01,2024-05-01,2,Híbrido 40 % Ridge + 60 % estacional,14296.0,14309.344286048025
+Nacional mensual,2024-03-01,2024-06-01,3,Ridge con rezagos,13332.0,14004.575093966176
+Nacional mensual,2024-03-01,2024-06-01,3,Ensamble estacional 60/40,13332.0,14315.0
+Nacional mensual,2024-03-01,2024-06-01,3,Híbrido 40 % Ridge + 60 % estacional,13332.0,14190.830037586471
+Nacional mensual,2024-06-01,2024-07-01,1,Ridge con rezagos,13837.0,14231.485186276264
+Nacional mensual,2024-06-01,2024-07-01,1,Ensamble estacional 60/40,13837.0,13820.199999999999
+Nacional mensual,2024-06-01,2024-07-01,1,Híbrido 40 % Ridge + 60 % estacional,13837.0,13984.714074510506
+Nacional mensual,2024-06-01,2024-08-01,2,Ridge con rezagos,14059.0,13877.913968552259
+Nacional mensual,2024-06-01,2024-08-01,2,Ensamble estacional 60/40,14059.0,14848.6
+Nacional mensual,2024-06-01,2024-08-01,2,Híbrido 40 % Ridge + 60 % estacional,14059.0,14460.325587420903
+Nacional mensual,2024-06-01,2024-09-01,3,Ridge con rezagos,14707.0,13648.833553322369
+Nacional mensual,2024-06-01,2024-09-01,3,Ensamble estacional 60/40,14707.0,14751.0
+Nacional mensual,2024-06-01,2024-09-01,3,Híbrido 40 % Ridge + 60 % estacional,14707.0,14310.133421328948
+Nacional mensual,2024-09-01,2024-10-01,1,Ridge con rezagos,15482.0,14186.719049745134
+Nacional mensual,2024-09-01,2024-10-01,1,Ensamble estacional 60/40,15482.0,14529.4
+Nacional mensual,2024-09-01,2024-10-01,1,Híbrido 40 % Ridge + 60 % estacional,15482.0,14392.327619898053
+Nacional mensual,2024-09-01,2024-11-01,2,Ridge con rezagos,14776.0,13937.351079108224
+Nacional mensual,2024-09-01,2024-11-01,2,Ensamble estacional 60/40,14776.0,13680.0
+Nacional mensual,2024-09-01,2024-11-01,2,Híbrido 40 % Ridge + 60 % estacional,14776.0,13782.94043164329
+Nacional mensual,2024-09-01,2024-12-01,3,Ridge con rezagos,13677.0,13446.18797928569
+Nacional mensual,2024-09-01,2024-12-01,3,Ensamble estacional 60/40,13677.0,11832.0
+Nacional mensual,2024-09-01,2024-12-01,3,Híbrido 40 % Ridge + 60 % estacional,13677.0,12477.675191714276
+Nacional mensual,2024-12-01,2025-01-01,1,Ridge con rezagos,14723.0,14076.726798978454
+Nacional mensual,2024-12-01,2025-01-01,1,Ensamble estacional 60/40,14723.0,13206.0
+Nacional mensual,2024-12-01,2025-01-01,1,Híbrido 40 % Ridge + 60 % estacional,14723.0,13554.290719591381
+Nacional mensual,2024-12-01,2025-02-01,2,Ridge con rezagos,13616.0,13947.565189237395
+Nacional mensual,2024-12-01,2025-02-01,2,Ensamble estacional 60/40,13616.0,12901.0
+Nacional mensual,2024-12-01,2025-02-01,2,Híbrido 40 % Ridge + 60 % estacional,13616.0,13319.626075694958
+Nacional mensual,2024-12-01,2025-03-01,3,Ridge con rezagos,14691.0,14176.565297936473
+Nacional mensual,2024-12-01,2025-03-01,3,Ensamble estacional 60/40,14691.0,13459.4
+Nacional mensual,2024-12-01,2025-03-01,3,Híbrido 40 % Ridge + 60 % estacional,14691.0,13746.26611917459
+Nacional mensual,2025-03-01,2025-04-01,1,Ridge con rezagos,14546.0,15085.185867946257
+Nacional mensual,2025-03-01,2025-04-01,1,Ensamble estacional 60/40,14546.0,14247.2
+Nacional mensual,2025-03-01,2025-04-01,1,Híbrido 40 % Ridge + 60 % estacional,14546.0,14582.394347178502
+Nacional mensual,2025-03-01,2025-05-01,2,Ridge con rezagos,14156.0,15108.94807985791
+Nacional mensual,2025-03-01,2025-05-01,2,Ensamble estacional 60/40,14156.0,14352.800000000001
+Nacional mensual,2025-03-01,2025-05-01,2,Híbrido 40 % Ridge + 60 % estacional,14156.0,14655.259231943164
+Nacional mensual,2025-03-01,2025-06-01,3,Ridge con rezagos,14401.0,14822.049350815794
+Nacional mensual,2025-03-01,2025-06-01,3,Ensamble estacional 60/40,14401.0,13332.0
+Nacional mensual,2025-03-01,2025-06-01,3,Híbrido 40 % Ridge + 60 % estacional,14401.0,13928.01974032632
+Nacional mensual,2025-06-01,2025-07-01,1,Ridge con rezagos,13785.0,14467.416270518697
+Nacional mensual,2025-06-01,2025-07-01,1,Ensamble estacional 60/40,13785.0,13837.0
+Nacional mensual,2025-06-01,2025-07-01,1,Híbrido 40 % Ridge + 60 % estacional,13785.0,14089.166508207478
+Nacional mensual,2025-06-01,2025-08-01,2,Ridge con rezagos,13818.0,14181.541758041669
+Nacional mensual,2025-06-01,2025-08-01,2,Ensamble estacional 60/40,13818.0,14059.0
+Nacional mensual,2025-06-01,2025-08-01,2,Híbrido 40 % Ridge + 60 % estacional,13818.0,14108.016703216668
+Nacional mensual,2025-06-01,2025-09-01,3,Ridge con rezagos,14755.0,14329.599409572998
+Nacional mensual,2025-06-01,2025-09-01,3,Ensamble estacional 60/40,14755.0,14707.0
+Nacional mensual,2025-06-01,2025-09-01,3,Híbrido 40 % Ridge + 60 % estacional,14755.0,14556.039763829198
+Nacional mensual,2025-09-01,2025-10-01,1,Ridge con rezagos,14529.0,14380.526544685974
+Nacional mensual,2025-09-01,2025-10-01,1,Ensamble estacional 60/40,14529.0,15196.8
+Nacional mensual,2025-09-01,2025-10-01,1,Híbrido 40 % Ridge + 60 % estacional,14529.0,14870.29061787439
+Nacional mensual,2025-09-01,2025-11-01,2,Ridge con rezagos,14136.0,14318.049553244033
+Nacional mensual,2025-09-01,2025-11-01,2,Ensamble estacional 60/40,14136.0,14337.6
+Nacional mensual,2025-09-01,2025-11-01,2,Híbrido 40 % Ridge + 60 % estacional,14136.0,14329.779821297612
+Nacional mensual,2025-09-01,2025-12-01,3,Ridge con rezagos,12380.0,14194.00083178308
+Nacional mensual,2025-09-01,2025-12-01,3,Ensamble estacional 60/40,12380.0,12939.0
+Nacional mensual,2025-09-01,2025-12-01,3,Híbrido 40 % Ridge + 60 % estacional,12380.0,13441.000332713233

@@ -1,0 +1,70 @@
+{
+  "generated_at": "2026-11-23T22:24:48-05:00",
+  "workbook": "datos/Resumen_CEMContigo.xlsx",
+  "delivery_copy": "00_ENTREGA_PRINCIPAL/Resumen_CEMContigo.xlsx",
+  "sha256": "6a32770d10dbe8de48bb495b5728e5fd6b76a25b4a0c527d146bb11051b3f2d4",
+  "delivery_sha256": "6a32770d10dbe8de48bb495b5728e5fd6b76a25b4a0c527d146bb11051b3f2d4",
+  "copies_identical": true,
+  "sheet_names": [
+    "Resumen",
+    "Serie_mensual",
+    "Territorios",
+    "Modelos",
+    "Fuentes"
+  ],
+  "row_counts": {
+    "series": 312,
+    "territories": 25,
+    "models": 7
+  },
+  "cached_controls": {
+    "cases_2025": 169536,
+    "observed_2026_jan_sep": 136604,
+    "forecast_2026_q4": 42783,
+    "estimated_2026": 179387,
+    "forecast_2027": 178065
+  },
+  "forecast_2026_q4": [
+    {
+      "period": "2026-10-01",
+      "cases": 14956,
+      "lower80": 13609,
+      "upper80": 16302,
+      "method": "Modelo Híbrido 40 % Ridge + 60 % estacional; intervalo conformal por horizonte con objetivo 80 %"
+    },
+    {
+      "period": "2026-11-01",
+      "cases": 14563,
+      "lower80": 13570,
+      "upper80": 15556,
+      "method": "Modelo Híbrido 40 % Ridge + 60 % estacional; intervalo conformal por horizonte con objetivo 80 %"
+    },
+    {
+      "period": "2026-12-01",
+      "cases": 13264,
+      "lower80": 11218,
+      "upper80": 15310,
+      "method": "Modelo Híbrido 40 % Ridge + 60 % estacional; intervalo conformal por horizonte con objetivo 80 %"
+    }
+  ],
+  "territorial_total": 179387,
+  "formula_samples": {
+    "cases_2025": "=SUMIFS(Serie_mensual!$E$5:$E$316,Serie_mensual!$B$5:$B$316,2025,Serie_mensual!$F$5:$F$316,\"Real\")",
+    "estimated_2026": "=B7+B8",
+    "lima_change": "=C5/B5-1",
+    "lima_rate": "=C5/G5*100000"
+  },
+  "charts": {
+    "Resumen": 2
+  },
+  "map_source_present": true,
+  "calculation": {
+    "mode": null,
+    "full_calc_on_load": true,
+    "force_full_calc": null
+  },
+  "limitations": [
+    "La estructura, fórmulas, valores en caché y gráficos se validaron programáticamente.",
+    "La apariencia final debe revisarse en Excel o LibreOffice antes de la entrega definitiva."
+  ]
+}

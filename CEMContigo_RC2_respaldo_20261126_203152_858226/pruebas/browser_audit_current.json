@@ -1,0 +1,146 @@
+{
+  "generated_at": "2026-11-24T03:26:49.314Z",
+  "target_url": "http://127.0.0.1:8765/",
+  "browser": "Chromium headless",
+  "results": [
+    {
+      "viewport": {
+        "name": "escritorio",
+        "width": 1440,
+        "height": 1000
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "viewChecks": [
+        {
+          "view": "panorama",
+          "visible": true,
+          "heading": "Qué ocurrió y qué podría ocurrir"
+        },
+        {
+          "view": "historico",
+          "visible": true,
+          "heading": "Estacionalidad y composición de 2025"
+        },
+        {
+          "view": "pronostico",
+          "visible": true,
+          "heading": "Pronóstico nacional con prueba temporal"
+        },
+        {
+          "view": "territorio",
+          "visible": true,
+          "heading": "Proyección anual por departamento"
+        },
+        {
+          "view": "escenarios",
+          "visible": true,
+          "heading": "Simulador de capacidad"
+        },
+        {
+          "view": "consultor",
+          "visible": true,
+          "heading": "Consultor analítico local"
+        },
+        {
+          "view": "metodologia",
+          "visible": true,
+          "heading": "Metodología, fuentes y límites"
+        }
+      ],
+      "interactionChecks": {
+        "mapDepartments": 25,
+        "mapKeyboardSelection": true,
+        "emptyFilter": true,
+        "simulatorChanged": {
+          "before": "823",
+          "after": "1,372"
+        },
+        "scenarioSaved": true,
+        "consultantAnswered": "El escenario central estima 179,387 casos.",
+        "csvDownloadBytes": 5175,
+        "corruptStorageRecovery": true
+      },
+      "horizontalOverflow": {
+        "panorama": 0,
+        "historico": 0,
+        "pronostico": 0,
+        "territorio": 0,
+        "escenarios": 0,
+        "consultor": 0,
+        "metodologia": 0
+      },
+      "passed": true
+    },
+    {
+      "viewport": {
+        "name": "movil",
+        "width": 390,
+        "height": 844
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "viewChecks": [
+        {
+          "view": "panorama",
+          "visible": true,
+          "heading": "Qué ocurrió y qué podría ocurrir"
+        },
+        {
+          "view": "historico",
+          "visible": true,
+          "heading": "Estacionalidad y composición de 2025"
+        },
+        {
+          "view": "pronostico",
+          "visible": true,
+          "heading": "Pronóstico nacional con prueba temporal"
+        },
+        {
+          "view": "territorio",
+          "visible": true,
+          "heading": "Proyección anual por departamento"
+        },
+        {
+          "view": "escenarios",
+          "visible": true,
+          "heading": "Simulador de capacidad"
+        },
+        {
+          "view": "consultor",
+          "visible": true,
+          "heading": "Consultor analítico local"
+        },
+        {
+          "view": "metodologia",
+          "visible": true,
+          "heading": "Metodología, fuentes y límites"
+        }
+      ],
+      "interactionChecks": {
+        "mapDepartments": 25,
+        "mapKeyboardSelection": true,
+        "emptyFilter": true,
+        "simulatorChanged": {
+          "before": "823",
+          "after": "1,372"
+        },
+        "scenarioSaved": true,
+        "consultantAnswered": "El escenario central estima 179,387 casos.",
+        "mobileMenuEscape": true,
+        "corruptStorageRecovery": true
+      },
+      "horizontalOverflow": {
+        "panorama": 0,
+        "historico": 0,
+        "pronostico": 0,
+        "territorio": 0,
+        "escenarios": 0,
+        "consultor": 0,
+        "metodologia": 0
+      },
+      "passed": true
+    }
+  ],
+  "passed": true
+}

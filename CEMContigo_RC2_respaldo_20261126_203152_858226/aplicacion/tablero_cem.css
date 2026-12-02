@@ -1,0 +1,59 @@
+@font-face {
+  font-family: Inter;
+  src: url(Inter.woff2) format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+}
+body, body * { font-family: Inter, sans-serif !important; }
+#panorama .dashboard-grid, #historico .dashboard-grid, #pronostico .dashboard-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+}
+#panorama .dashboard-grid { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+.cem-panel-stack {
+  display: grid;
+  min-width: 0;
+  gap: 16px;
+  align-content: start;
+}
+#panorama .panel-wide, #historico .panel-wide, #pronostico .panel-wide { grid-row: auto; }
+#historico .panel-wide, #pronostico .panel-wide { grid-column: 1 / -1; }
+#panorama .text-button { font-size: 1rem; font-weight: 600; text-align: left; }
+#panorama .chart-actions { gap: 6px 16px; justify-content: flex-start; }
+.cem-welcome { background: linear-gradient(140deg, #fff 55%, #f2e9f5); }
+.cem-welcome p { margin: .55rem 0; }
+.cem-welcome ul { margin: 8px 0 16px; padding-left: 1.25rem; color: var(--muted); }
+.chart-wrap.cem-interactive, .chart-wrap.cem-interactive .chart {
+  min-height: 0;
+  height: auto;
+}
+.chart-wrap.cem-interactive, .cem-compare-graph {
+  overflow-x: auto;
+  max-width: 100%;
+}
+.chart-wrap.cem-interactive .chart { min-width: 550px; overflow: hidden; }
+.cem-compare-graph svg { min-width: 520px; }
+.cem-interactive [data-ficha], [data-ficha].rank-row, [data-ficha].composition-row { cursor: pointer; }
+.cem-interactive [data-ficha]:focus-visible, .rank-row:focus-visible, .composition-row:focus-visible {
+  outline: 2px solid #5a2368; outline-offset: 2px;
+}
+.cem-interactive svg [data-ficha]:is(:hover, :focus-visible, [aria-describedby]) {
+  filter: drop-shadow(0 0 2px #5a2368);
+}
+.cem-model-controls { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0; }
+.cem-model-controls label { display: grid; gap: 4px; font-weight: 600; font-size: .92rem; }
+.cem-model-controls select { max-width: 100%; font-size: 1rem; }
+.cem-compare-status:empty, #scenarioSaved:empty { display: none; }
+.scenario-result { min-height: 0; justify-content: flex-start; }
+.scenario-number { margin: 16px 0; }
+.cem-scenario-actions { margin-top: auto; border-top: 1px solid var(--border); padding-top: 10px; }
+#saveScenario { padding: 7px 14px; font-size: .9rem; min-height: 36px; }
+#scenarioSaved { margin: 6px 0 0; min-height: 0; }
+@media (max-width: 1100px) {
+  #panorama .dashboard-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 700px) {
+  #historico .dashboard-grid, #pronostico .dashboard-grid { grid-template-columns: minmax(0, 1fr); }
+  .cem-model-controls label { flex: 1 1 100%; }
+  .controls-panel output { position: static; }
+}

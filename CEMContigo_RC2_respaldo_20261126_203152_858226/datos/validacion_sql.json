@@ -1,0 +1,44 @@
+{
+  "monthly_2025": {
+    "departments": 25,
+    "months": 12,
+    "department_month_rows": 300,
+    "cases": 169536
+  },
+  "annual_2025": {
+    "departments": 25,
+    "cases": 169536
+  },
+  "forecast_2026": {
+    "departments": 25,
+    "forecast_cases": 179387
+  },
+  "reconciliation_2025": {
+    "annual_source_cases": 169536,
+    "microdata_monthly_cases": 169536,
+    "national_difference": 0,
+    "departments_with_source_difference": 2
+  },
+  "top_5_forecast_2026": [
+    {
+      "department": "LIMA",
+      "forecast_cases": 46824
+    },
+    {
+      "department": "AREQUIPA",
+      "forecast_cases": 17095
+    },
+    {
+      "department": "CUSCO",
+      "forecast_cases": 11703
+    },
+    {
+      "department": "LA LIBERTAD",
+      "forecast_cases": 9073
+    },
+    {
+      "department": "ANCASH",
+      "forecast_cases": 8925
+    }
+  ]
+}

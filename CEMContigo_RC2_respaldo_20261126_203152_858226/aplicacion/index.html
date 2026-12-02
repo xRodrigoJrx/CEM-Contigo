@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CEMContigo, tablero demostrativo de analítica predictiva sobre datos agregados de los CEMF del Perú.">
+  <title>CEMContigo | Analítica para la planificación</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="consultor_fichas.css">
+<link rel="stylesheet" href="tablero_cem.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Navegación principal">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">C</span>
+        <div>
+          <strong>CEMContigo</strong>
+          <small>Analítica responsable</small>
+        </div>
+      </div>
+      <nav class="nav-list">
+        <button class="nav-item is-active" data-view="panorama" aria-current="page"><span aria-hidden="true">⌂</span> Panorama</button>
+        <button class="nav-item" data-view="historico"><span aria-hidden="true">↗</span> Histórico</button>
+        <button class="nav-item" data-view="pronostico"><span aria-hidden="true">◫</span> Pronóstico</button>
+        <button class="nav-item" data-view="territorio"><span aria-hidden="true">⌖</span> Territorio</button>
+        <button class="nav-item" data-view="escenarios"><span aria-hidden="true">≋</span> Escenarios</button>
+        <button class="nav-item" data-view="consultor"><span aria-hidden="true">✦</span> Asistente inteligente</button>
+        <button class="nav-item" data-view="metodologia"><span aria-hidden="true">ⓘ</span> Metodología</button>
+      </nav>
+      <div class="privacy-note">
+        <span class="privacy-icon" aria-hidden="true">◆</span>
+        <div><strong>Privacidad primero</strong><br><span>Solo datos agregados</span></div>
+      </div>
+    </aside>
+
+    <main id="contenido" class="main-content">
+      <div id="loadingState" class="loading-state" role="status" aria-live="polite">Preparando los datos agregados de la demostración…</div>
+      <header class="topbar">
+        <button id="menuButton" class="icon-button mobile-only" aria-controls="sidebar" aria-expanded="false" aria-label="Abrir menú">☰</button>
+        <div>
+          <p class="eyebrow">Programa Nacional Warmi Ñan · demostración académica</p>
+          <h1>Panorama de la demanda atendida por los CEMF</h1>
+          <p class="subtitle">Registros reales agregados, pronósticos auditables y escenarios de planificación claramente diferenciados.</p>
+        </div>
+        <button class="method-button" data-jump="metodologia">Ver metodología</button>
+      </header>
+
+      <section class="trace-strip" aria-label="Trazabilidad del dato">
+        <div><span>Último dato CEMF</span><strong>Octubre de 2026</strong></div>
+        <div><span>Cobertura</span><strong>Nacional y departamental</strong></div>
+        <div><span>Granularidad publicada</span><strong>Solo agregados</strong></div>
+        <div><span>Actualización de los datos</span><strong id="projectUpdate">—</strong></div>
+      </section>
+
+      <section id="panorama" class="view is-visible" tabindex="-1">
+        <div class="section-heading">
+          <div><p class="eyebrow">Resumen ejecutivo</p><h2>Qué ocurrió y qué podría ocurrir</h2></div>
+          <div class="legend-pills" aria-label="Tipos de información">
+            <span class="pill real">Dato real agregado</span>
+            <span class="pill forecast">Pronóstico del modelo</span>
+            <span class="pill simulated">Escenario simulado</span>
+          </div>
+        </div>
+
+        <div class="kpi-grid">
+          <article class="kpi-card kpi-historical">
+            <div class="kpi-icon" aria-hidden="true">●</div>
+            <p>Casos atendidos en 2025</p><strong id="kpi2025">—</strong>
+            <span>Periodo anual definitivo</span>
+          </article>
+          <article class="kpi-card kpi-current">
+            <div class="kpi-icon" aria-hidden="true">◐</div>
+            <p>Casos de enero a octubre 2026</p><strong id="kpi2026Observed">—</strong>
+            <span>Dato preliminar oficial</span>
+          </article>
+          <article class="kpi-card kpi-forecast">
+            <div class="kpi-icon" aria-hidden="true">◆</div>
+            <p>Cierre estimado de 2026</p><strong id="kpi2026Forecast">—</strong>
+            <span id="kpiForecastDelta">Incluye noviembre y diciembre proyectados</span>
+          </article>
+          <article class="kpi-card kpi-network">
+            <div class="kpi-icon" aria-hidden="true">▦</div>
+            <p>CEMF implementados</p><strong id="kpiCenters">—</strong>
+            <span>Cifra oficial a diciembre de 2025</span>
+          </article>
+        </div>
+
+        <div class="dashboard-grid">
+          <div class="cem-panel-stack"><article class="panel panel-wide">
+            <div class="panel-head">
+              <div><span class="panel-kicker">Serie nacional</span><h3>Casos atendidos por mes</h3></div>
+              <div class="chart-key"><span><i class="key-dot historical"></i>Real</span><span><i class="key-dot forecast"></i>Pronóstico 1–3 meses</span><span>Exploratorio: ocre</span></div>
+            </div>
+            <p class="panel-note">La banda morada corresponde solo a noviembre de 2026–enero de 2027, horizontes 1–3 evaluados. La línea ocre posterior es exploratoria y no tiene intervalo validado.</p>
+            <div class="chart-wrap"><svg id="nationalChart" class="chart" role="img" aria-labelledby="nationalChartTitle nationalChartDesc"><title id="nationalChartTitle">Serie mensual de casos atendidos</title><desc id="nationalChartDesc">Evolución mensual real y pronosticada de casos atendidos por los CEMF.</desc></svg><div id="chartTooltip" class="chart-tooltip" role="status"></div></div>
+            <div class="chart-actions"><button class="text-button" id="downloadNational">Descargar serie agregada CSV</button><button class="text-button" data-jump="pronostico">Revisar el modelo</button></div>
+          </article>
+          <article class="panel cem-welcome">
+            <h3>Asistente inteligente</h3>
+            <p>Escribe una pregunta en tus propias palabras para explorar los datos de los CEMF.</p>
+            <ul>
+              <li>Consultar casos por periodo o departamento</li>
+              <li>Comparar años o ver diferencias en el mapa</li>
+              <li>Preguntar por un pronóstico o su margen de error</li>
+            </ul>
+            <button type="button" class="secondary-button" data-jump="consultor">Abrir asistente</button>
+          </article>
+          </div>
+          <div class="cem-panel-stack"><article class="panel">
+            <div class="panel-head"><div><span class="panel-kicker">Territorios</span><h3>Mayor volumen proyectado</h3></div></div>
+            <p class="panel-note">Volumen del servicio, no prevalencia de violencia.</p>
+            <div id="topDepartments" class="rank-bars" aria-label="Departamentos con mayor volumen proyectado"></div>
+            <button class="text-button" data-jump="territorio">Ver los 25 ámbitos territoriales</button>
+          </article><article class="panel insight-panel">
+            <span class="panel-kicker">Lectura rápida</span>
+            <h3>Una proyección sirve para anticipar, no para decidir sola</h3>
+            <p id="executiveInsight">El sistema está preparando una lectura del periodo.</p>
+            <div class="inline-warning"><strong>Importante:</strong> los casos atendidos miden demanda registrada del servicio. No representan todos los hechos de violencia.</div>
+          </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="historico" class="view" tabindex="-1">
+        <div class="section-heading"><div><p class="eyebrow">Análisis histórico</p><h2>Histórico mensual de casos atendidos</h2></div><span class="pill real">Dato real agregado</span></div>
+        <div class="filter-row">
+          <label>Año<select id="historyYear"></select></label>
+          <label>Ámbito territorial<select id="historyDepartment"><option value="ALL">Nacional</option></select></label>
+          <button id="resetHistory" class="secondary-button">Restablecer</button>
+        </div>
+        <div class="dashboard-grid">
+          <article class="panel panel-wide">
+            <div class="panel-head"><div><span class="panel-kicker">Detalle mensual</span><h3 id="historyTitle">Casos registrados en 2025</h3></div></div>
+            <div class="chart-wrap compact"><svg id="historyChart" class="chart" role="img" aria-labelledby="historyChartTitle historyChartDesc"><title id="historyChartTitle">Casos mensuales de 2025</title><desc id="historyChartDesc">Serie agregada seleccionada para los doce meses de 2025.</desc></svg></div>
+            <div id="historySummary" class="summary-line"></div>
+          </article>
+          <article class="panel">
+            <div class="panel-head"><div><span class="panel-kicker">Perfil nacional de 2025</span><h3>Tipo de violencia</h3></div></div>
+            <div id="violenceComposition" class="composition-list"></div>
+          </article>
+          <article class="panel">
+            <div class="panel-head"><div><span class="panel-kicker">Perfil nacional de 2025</span><h3>Nivel de riesgo</h3></div></div>
+            <div id="riskComposition" class="composition-list"></div>
+          </article>
+          <article class="panel panel-wide context-panel">
+            <div class="panel-head"><div><span class="panel-kicker">Indicador de contexto separado</span><h3>Hechos registrados por la PNP en SIDPOL</h3></div><span class="pill contextual">Contexto policial</span></div>
+            <p class="panel-note">Esta serie no se suma a los casos CEMF y no se usa como sustituto de la demanda de atención.</p>
+            <div class="chart-wrap compact"><svg id="sidpolChart" class="chart" role="img" aria-labelledby="sidpolTitle sidpolDesc"><title id="sidpolTitle">Registros mensuales SIDPOL</title><desc id="sidpolDesc">Hechos de violencia registrados por la Policía Nacional del Perú.</desc></svg></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="pronostico" class="view" tabindex="-1">
+
+
+        <div class="section-heading"><div><p class="eyebrow">Modelo predictivo</p><h2>Pronóstico nacional con prueba temporal</h2></div><span class="pill forecast">Pronóstico del modelo</span></div>
+        <div class="forecast-hero">
+          <div><span>Modelo seleccionado</span><strong id="selectedModel">—</strong><small>Elegido por desempeño fuera de muestra y estabilidad.</small></div>
+          <div><span>Corte de entrenamiento</span><strong>Octubre 2026</strong><small>Los meses observados de 2026 son preliminares.</small></div>
+          <div><span>Horizonte operativo</span><strong>Noviembre de 2026–enero de 2027</strong><small>Desde febrero de 2027 se muestra una extensión exploratoria.</small></div>
+        </div>
+        <div class="dashboard-grid">
+          <article class="panel panel-wide">
+            <div class="panel-head"><div><span class="panel-kicker">Siguiente trimestre</span><h3>Pronóstico e intervalo de referencia</h3></div></div>
+            <div id="forecastCards" class="forecast-months"></div>
+            <div class="chart-wrap forecast-detail-chart">
+              <svg id="forecastChart" class="chart" role="img" aria-label="Serie nacional mensual con datos reales y pronósticos"></svg>
+            </div>
+            <p class="panel-note forecast-reading">Azul: observado. Morado: pronóstico de 1–3 meses con intervalos evaluados. Ocre: proyección exploratoria posterior, sin banda ni cobertura declarada.</p>
+          </article>
+
+          <article id="cem-modelos" class="panel panel-wide">
+            <div class="panel-head"><div><span class="panel-kicker">Escenarios y validación</span><h3>Explora los modelos</h3></div></div>
+            <div class="cem-model-controls">
+              <label>Modelo<select id="cem-modelo" disabled></select></label>
+              <label>Gráfico<select id="cem-grafico-modelo" disabled>
+                <option value="abanico">Abanico anual</option>
+                <option value="dispersion">Observado frente a estimado</option>
+              </select></label>
+            </div>
+            <p class="panel-note cem-compare-status" role="status"></p>
+            <button type="button" class="secondary-button" hidden>Reintentar</button>
+            <div class="cem-compare-graph cem-interactive"></div>
+            <p class="panel-note cem-compare-reading"></p>
+          </article>
+          <article class="panel">
+            <div class="panel-head"><div><span class="panel-kicker">Desempeño</span><h3>Comparación de modelos</h3></div></div>
+            <div id="modelMetrics" class="model-list"></div>
+            <p class="metric-help"><strong>WAPE:</strong> error absoluto total como proporción del volumen real. Un valor menor indica mejor ajuste.</p>
+          </article>
+          <article class="panel methodology-mini">
+            <span class="panel-kicker">Cómo leerlo</span>
+            <h3>Validación temporal</h3>
+            <ol><li>Se entrena solo con meses anteriores.</li><li>Se predice un periodo futuro.</li><li>Se compara con el valor real y se repite.</li></ol>
+            <p>Este procedimiento evita utilizar información del futuro durante la evaluación.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="territorio" class="view" tabindex="-1">
+
+
+        <div class="section-heading"><div><p class="eyebrow">Análisis territorial</p><h2>Proyección anual por departamento</h2></div><span class="pill forecast">Escenario territorial anual</span></div>
+        <p class="section-intro">El cierre territorial suma lo observado y distribuye noviembre y diciembre según los mismos meses de 2025. El rango es orientativo.</p>
+        <div class="filter-row">
+          <label class="search-field">Buscar departamento<input id="territorySearch" type="search" placeholder="Ejemplo: Arequipa"></label>
+          <label>Ordenar por<select id="territorySort"><option value="forecast">Casos proyectados</option><option value="rate">Tasa por 100 mil</option><option value="change">Variación</option><option value="name">Nombre</option></select></label>
+          <button id="downloadTerritory" class="secondary-button">Descargar tabla CSV</button>
+        </div>
+        <div class="territory-layout">
+          <article class="panel territory-map-panel">
+            <div class="panel-head"><div><span class="panel-kicker">Mapa interactivo</span><h3>Escenario 2026 por departamento</h3></div><span class="pill forecast">25 territorios</span></div>
+            <p class="panel-note">Selecciona un departamento para filtrar la comparación. “Real 2025” procede del consolidado anual; el Histórico usa agregados mensuales. Lima difiere en +36 y Callao en −36 entre fuentes, sin alterar el total nacional.</p>
+            <div class="territory-map-layout">
+              <div class="territory-map-wrap"><svg id="territoryMap" role="img" tabindex="-1" aria-label="Mapa departamental del Perú con proyección anual 2026"></svg></div>
+              <aside id="territoryMapDetail" class="map-detail" aria-live="polite"><span class="panel-kicker">Detalle</span><h4>Selecciona un departamento</h4><p>Usa el mapa, el buscador o el teclado para explorar los 25 territorios.</p></aside>
+            </div>
+            <div class="map-legend"><span>Menor volumen</span><i></i><span>Mayor volumen</span></div>
+            <p class="map-source">Geometría: límites departamentales INEI 2007, publicados por MINAM/GEOIDEP y convertidos a GeoJSON por peru-geojson.</p>
+          </article>
+          <article class="panel"><div class="panel-head"><div><span class="panel-kicker">Comparación</span><h3>Volumen anual estimado</h3></div></div><div id="territoryBars" class="territory-bars"></div></article>
+          <article class="panel table-panel">
+            <div class="table-scroll"><table><caption class="sr-only">Resultados departamentales</caption><thead><tr><th scope="col">Departamento</th><th scope="col">Real 2025</th><th scope="col">Pronóstico 2026</th><th scope="col">Rango orientativo</th><th scope="col">Variación</th><th scope="col">Tasa por 100 mil</th></tr></thead><tbody id="territoryTableBody"></tbody></table></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="escenarios" class="view" tabindex="-1">
+        <div class="section-heading"><div><p class="eyebrow">Planificación</p><h2>Simulador de capacidad</h2></div><span class="pill simulated">Escenario simulado</span></div>
+        <div class="scenario-warning"><strong>Estos valores son supuestos de trabajo.</strong> La carpeta original no contiene dotación, horas disponibles ni productividad real por CEMF.</div>
+        <div class="scenario-grid">
+          <article class="panel controls-panel">
+            <label>Demanda anual del escenario <output id="scenarioDemandOutput">—</output><input id="scenarioDemand" type="range" min="150000" max="210000" step="500" value="180000"></label>
+            <label>Casos por profesional al mes <output id="productivityOutput">—</output><input id="scenarioProductivity" type="range" min="8" max="35" step="1" value="20"></label>
+            <label>Profesionales disponibles <output id="staffOutput">—</output><input id="scenarioStaff" type="range" min="300" max="1200" step="10" value="750"></label>
+            <label>Reserva operativa <output id="reserveOutput">—</output><input id="scenarioReserve" type="range" min="0" max="25" step="1" value="10"></label>
+          </article>
+          <article class="panel scenario-result">
+            <span class="panel-kicker">Resultado del supuesto</span>
+            <div class="scenario-number"><strong id="requiredStaff">—</strong><span>profesionales equivalentes requeridos</span></div>
+            <div class="gap-meter"><div id="gapMeterFill"></div></div>
+            <p id="scenarioNarrative">Ajusta los controles para explorar un escenario.</p>
+            <div class="cem-scenario-actions">
+              <button id="saveScenario" class="secondary-button">Guardar en este navegador</button>
+              <p id="scenarioSaved" class="saved-message" aria-live="polite"></p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="consultor" class="view" tabindex="-1">
+
+
+        <div class="section-heading"><div><p class="eyebrow">Consulta guiada</p><h2>Consultor analítico local</h2></div><span class="pill real">Respuestas sobre agregados</span></div>
+        <p class="section-intro">Interpreta preguntas frecuentes con reglas transparentes. No accede a registros individuales ni genera datos que no estén en la base. IA generativa: pendiente de activación.</p>
+        <div class="consultant-layout">
+          <article class="panel consultant-input">
+            <label for="consultantQuestion">Escribe una pregunta</label>
+            <div class="question-row"><input id="consultantQuestion" type="text" placeholder="¿Qué departamentos tienen mayor volumen proyectado?"><button id="askConsultant" class="primary-button">Consultar</button></div>
+            <div class="suggestions" aria-label="Preguntas sugeridas">
+              <button>¿Cuántos casos se atendieron en 2025?</button>
+              <button>¿Cuál es el cierre estimado de 2026?</button>
+              <button>¿Qué departamentos tienen mayor volumen en 2025?</button>
+              <button>Compara Lima y Cusco en marzo de 2025</button>
+              <button>¿Cuántos casos hubo en Arequipa en marzo de 2025?</button>
+              <button>Explícame el modelo y su error</button>
+              <button>¿Los datos policiales son casos CEMF?</button>
+              <button>¿Cómo se protege la privacidad?</button>
+            </div>
+          </article>
+          <article class="panel consultant-answer" aria-live="polite">
+            <div class="assistant-avatar" aria-hidden="true">C</div>
+            <div><span class="panel-kicker">Respuesta sustentada</span><h3 id="answerTitle">Listo para consultar</h3><p id="answerText">Selecciona una pregunta sugerida o escribe la tuya. La respuesta incluirá periodo, fuente y límites de interpretación.</p><div id="answerEvidence" class="answer-evidence"></div></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="metodologia" class="view" tabindex="-1">
+        <div class="section-heading"><div><p class="eyebrow">Transparencia</p><h2>Metodología, fuentes y límites</h2></div></div>
+        <div class="method-grid">
+          <article class="panel"><span class="step-number">1</span><h3>Datos reales</h3><p>La serie objetivo proviene de registros administrativos agregados de los CEMF. Se contrasta 2025 entre la serie mensual, el agregado por centro y el registro detallado.</p></article>
+          <article class="panel"><span class="step-number">2</span><h3>Preparación</h3><p>Se normalizan nombres territoriales, fechas y codificación. Los microdatos se transforman en totales; ninguna fila individual pasa a la interfaz.</p></article>
+          <article class="panel"><span class="step-number">3</span><h3>Modelado</h3><p>Se comparan baselines y modelos con rezagos mediante validación temporal. La selección privilegia error fuera de muestra, estabilidad y explicación.</p></article>
+          <article class="panel"><span class="step-number">4</span><h3>Uso responsable</h3><p>El pronóstico apoya la planificación. No mide prevalencia, no califica personas y no reemplaza el criterio institucional.</p></article>
+        </div>
+        <article class="panel sources-panel">
+          <div class="panel-head"><div><span class="panel-kicker">Fuentes primarias</span><h3>Procedencia de los datos</h3></div></div>
+          <div id="sourcesList" class="sources-list"></div>
+        </article>
+      </section>
+
+      <footer><span>CEMContigo · proyecto académico con datos agregados</span><span>IA y ciencia de datos con trazabilidad</span></footer>
+    </main>
+  </div>
+  <script src="peru_departamentos.js"></script>
+  <script src="datos.js"></script>
+  <script src="consultor.js"></script>
+  <script src="grafico_detalle.js"></script>
+  <script src="app.js"></script>
+  <script src="html2canvas.min.js"></script>
+<script src="consultor_groq.js"></script>
+<script src="consultor_fichas.js" defer></script>
+<script src="consultor_graficos.js" defer></script>
+<script src="tablero_cem.js" defer></script>
+<script src="datos_consulta.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+{
+  "html": "aplicacion/index.html",
+  "document_language": "es",
+  "landmarks": {
+    "main": 1,
+    "nav": 1,
+    "h1": 1
+  },
+  "skip_targets": [
+    "contenido"
+  ],
+  "missing_skip_targets": [],
+  "ids": 66,
+  "duplicate_ids": [],
+  "controls": 8,
+  "unlabeled_controls": [],
+  "buttons": 24,
+  "unnamed_buttons": [],
+  "remote_runtime_references": [],
+  "missing_local_references": [],
+  "missing_navigation_targets": [],
+  "scripts": [
+    "peru_departamentos.js",
+    "datos.js",
+    "consultor.js",
+    "app.js"
+  ],
+  "script_order_matches": true,
+  "limitations": [
+    "No evalúa diseño visual, contraste calculado, consola, descargas ni comportamiento responsive.",
+    "Debe complementarse con una prueba en navegador cuando el entorno la permita."
+  ]
+}

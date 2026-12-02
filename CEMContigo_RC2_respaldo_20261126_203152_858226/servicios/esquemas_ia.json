@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Solicitud explicativa CEMContigo",
+  "type": "object",
+  "required": ["question", "evidence"],
+  "additionalProperties": false,
+  "properties": {
+    "question": { "type": "string", "minLength": 1, "maxLength": 1000 },
+    "evidence": {
+      "type": "object",
+      "description": "Solo agregados calculados por el motor determinista; nunca microdatos."
+    }
+  }
+}
+

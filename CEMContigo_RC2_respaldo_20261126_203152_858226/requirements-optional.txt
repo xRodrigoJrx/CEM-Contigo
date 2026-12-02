@@ -1,0 +1,4 @@
+-r requirements.txt
+
+# Solo se necesita para ejecutar manualmente el candidato Holt-Winters opcional.
+statsmodels>=0.14,<1

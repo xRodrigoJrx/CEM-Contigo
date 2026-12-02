@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+
+# Las fuentes sensibles se conservan en el DataLake, fuera del historial Git.
+/DataLake/
+/source/raw/*
+!/source/raw/README.md
+
+# Salidas intermedias reproducibles; los derivados publicados viven en datos/ y modelo/.
+/analysis/processed/*
+/analysis/models/*
+!/analysis/README.md
+

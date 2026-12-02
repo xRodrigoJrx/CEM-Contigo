@@ -1,0 +1,42 @@
+CEMContigo — proyecto de IA y ciencia de datos
+Última actualización técnica: 23 de noviembre de 2026
+
+1. Para ver la interfaz, abra la carpeta "aplicacion" y haga doble clic en "index.html".
+   También puede ejecutar "EJECUTAR_DEMO.bat" desde esta carpeta.
+2. Para revisar los resultados, abra "datos\Resumen_CEMContigo.xlsx".
+3. Para conocer el trabajo realizado y lo que falta, abra
+   "guia\Guia_docente_CEMContigo.docx".
+4. Para auditar los supuestos y métricas, revise "modelo\FICHA_DEL_MODELO.md",
+   "datos\AUDITORIA_DATOS_REALES.md" y "pruebas\RESULTADOS_PRUEBAS.md".
+5. Para continuar el trabajo con los alumnos, utilice las tres actividades de
+   "guia\TAREAS_PARA_ALUMNOS.md".
+6. Para crear un ZIP verificado fuera de la carpeta del proyecto, ejecute
+   "python preparacion\crear_paquete_entrega.py" después de aprobar las pruebas.
+
+Cómo leer los resultados
+------------------------
+- Dato real: registro agregado publicado por una fuente oficial.
+- Pronóstico: estimación producida por un modelo y acompañada de incertidumbre.
+- Escenario simulado: cálculo de capacidad construido con supuestos ajustables.
+- Contexto SIDPOL: denuncias policiales; no equivale a demanda de los CEMF.
+
+Resultados principales
+----------------------
+- Casos CEMF en 2025: 169 536.
+- Casos observados entre enero y setiembre de 2026: 136 604.
+- Cierre estimado de 2026: 179 387.
+- Pronóstico octubre-diciembre de 2026: 42 783 casos.
+- Modelo nacional: híbrido de 40 % Ridge con rezagos y 60 % ensamble estacional.
+
+Advertencia importante
+----------------------
+Los casos atendidos por los CEMF no miden la prevalencia de violencia en la
+población. La simulación de recursos no es una recomendación automática y no
+debe utilizarse para decisiones operativas sin datos reales de capacidad,
+personal, tiempos de atención y validación institucional.
+
+Privacidad
+----------
+Este paquete no distribuye el archivo detallado de 169 536 registros. La
+interfaz, el Excel y los CSV trabajan con agregados que no identifican personas.
+

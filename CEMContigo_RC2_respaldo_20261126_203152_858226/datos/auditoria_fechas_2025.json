@@ -1,0 +1,40 @@
+{
+  "source_file": "BD Registro de Casos - Año 2025 SDP.csv",
+  "date_format": "%m/%d/%Y",
+  "raw_rows": 169536,
+  "valid_dates": 169536,
+  "invalid_dates": 0,
+  "years": [
+    2025
+  ],
+  "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "monthly_totals": {
+    "1": 14723,
+    "2": 13616,
+    "3": 14691,
+    "4": 14546,
+    "5": 14156,
+    "6": 14401,
+    "7": 13785,
+    "8": 13818,
+    "9": 14755,
+    "10": 14529,
+    "11": 14136,
+    "12": 12380
+  },
+  "department_total": 169536,
+  "unmapped_departments": 0
+}

@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-11-23T22:29:20-05:00",
+  "file": "guia/Guia_docente_CEMContigo.docx",
+  "delivery_copy": "00_ENTREGA_PRINCIPAL/Guia_docente_CEMContigo.docx",
+  "sha256": "fdd90f75c14bb56fb347e8b7bed8ff16dcea0816f87ad666758361ba635a6f6d",
+  "delivery_sha256": "fdd90f75c14bb56fb347e8b7bed8ff16dcea0816f87ad666758361ba635a6f6d",
+  "counts": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "structure": {
+    "headings": 30,
+    "tables": 9,
+    "images": 3,
+    "images_with_alt_text": 3
+  },
+  "checks": {
+    "copies_identical": true,
+    "arial_style_present": true,
+    "all_images_have_alt_text": true,
+    "current_intervals_present": true,
+    "obsolete_intervals_absent": true,
+    "outdated_visual_claim_absent": true,
+    "map_and_sql_documented": true,
+    "browser_validation_documented": true,
+    "visual_revalidation_pending_absent": true
+  },
+  "render": {
+    "pages": 10,
+    "note": "Renderizado con LibreOffice.",
+    "manual_reviewed_pages": [
+      1,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "manual_result": "Sin recortes ni páginas casi vacías en las vistas revisadas."
+  },
+  "findings": [],
+  "limitations": [
+    "La validación estructural no sustituye el comprobador de accesibilidad de Microsoft Word.",
+    "La auditoría en Chromium no sustituye una prueba institucional con usuarios de planificación regional."
+  ]
+}

@@ -1,0 +1,26 @@
+﻿department,lag1,observed_2026,forecast_cases,lower80,upper80,change_vs_2025,population,rate_per_100k,year,model,status,source
+AMAZONAS,2251,2290,2701,2667,2735,0.19991115059973352,430305,627.7,2026,Observado + reparto mensual,Escenario de cierre,Cuadro 2.7 de octubre 2026 y participaciones de noviembre y diciembre de 2025
+ANCASH,8194,6794,8185,8069,8301,-0.001098364657066142,1208895,677.1,2026,Observado + reparto mensual,Escenario de cierre,Cuadro 2.7 de octubre 2026 y participaciones de noviembre y diciembre de 2025
+APURIMAC,3177,2533,3060,3016,3104,-0.03682719546742208,423128,723.2,2026,Observado + reparto mensual,Escenario de cierre,Cuadro 2.7 de octubre 2026 y participaciones de noviembre y diciembre de 2025
+AREQUIPA,16013,14192,16899,16673,17124,0.05533004433897459,1656746,1020.0,2026,Observado + reparto mensual,Escenario de cierre,Cuadro 2.7 de octubre 2026 y participaciones de noviembre y diciembre de 2025
+AYACUCHO,5939,5339,6473,6380,6567,0.0899141269574002,668193,968.7,2026,Observado + reparto mensual,Escenario de cierre,Cuadro 2.7 de octubre 2026 y participaciones de noviembre y diciembre de 2025
+CAJAMARCA,4126,3914,4591,4535,4647,0.11269995152690249,1439748,318.9,2026,Observado + reparto mensual,Escenario de cierre,Cuadro 2.7 de octubre 2026 y participaciones de noviembre y diciembre de 2025
+CALLAO,4407,4609,5415,5349,5482,0.22872702518720223,1247227,434.2,2026,Observado + reparto mensual,Escenario de cierre,Cuadro 2.7 de octubre 2026 y participaciones de noviembre y diciembre de 2025
+CUSCO,11081,9530,11430,11272,11588,0.03149535240501766,1414069,808.3,2026,Observado + reparto mensual,Escenario de cierre,Cuadro 2.7 de octubre 2026 y participaciones de noviembre y diciembre de 2025
+HUANCAVELICA,2674,2059,2534,2495,2574,-0.05235602094240843,319894,792.1,2026,Observado + reparto mensual,Escenario de cierre,Cuadro 2.7 de octubre 2026 y participaciones de noviembre y diciembre de 2025
+HUANUCO,5659,4943,5919,5838,6000,0.04594451316487014,737187,802.9,2026,Observado + reparto mensual,Escenario de cierre,Cuadro 2.7 de octubre 2026 y participaciones de noviembre y diciembre de 2025
+ICA,6676,5699,6771,6682,6860,0.014230077890952764,1104956,612.8,2026,Observado + reparto mensual,Escenario de cierre,Cuadro 2.7 de octubre 2026 y participaciones de noviembre y diciembre de 2025
+JUNIN,7212,5913,7072,6976,7168,-0.019412090959511907,1385412,510.5,2026,Observado + reparto mensual,Escenario de cierre,Cuadro 2.7 de octubre 2026 y participaciones de noviembre y diciembre de 2025
+LA LIBERTAD,8708,8418,9807,9691,9923,0.1262057877813505,2181593,449.5,2026,Observado + reparto mensual,Escenario de cierre,Cuadro 2.7 de octubre 2026 y participaciones de noviembre y diciembre de 2025
+LAMBAYEQUE,3958,3956,4564,4513,4615,0.15310763011622042,1382858,330.0,2026,Observado + reparto mensual,Escenario de cierre,Cuadro 2.7 de octubre 2026 y participaciones de noviembre y diciembre de 2025
+LIMA,44262,42743,49857,49263,50452,0.12640639826487732,11618679,429.1,2026,Observado + reparto mensual,Escenario de cierre,Cuadro 2.7 de octubre 2026 y participaciones de noviembre y diciembre de 2025
+LORETO,3514,2779,3273,3232,3314,-0.06858281161070001,1069225,306.1,2026,Observado + reparto mensual,Escenario de cierre,Cuadro 2.7 de octubre 2026 y participaciones de noviembre y diciembre de 2025
+MADRE DE DIOS,1465,1240,1451,1434,1469,-0.009556313993174026,209165,693.7,2026,Observado + reparto mensual,Escenario de cierre,Cuadro 2.7 de octubre 2026 y participaciones de noviembre y diciembre de 2025
+MOQUEGUA,1772,1483,1798,1772,1824,0.0146726862302482,204742,878.2,2026,Observado + reparto mensual,Escenario de cierre,Cuadro 2.7 de octubre 2026 y participaciones de noviembre y diciembre de 2025
+PASCO,1450,1258,1526,1504,1549,0.05241379310344829,261297,584.0,2026,Observado + reparto mensual,Escenario de cierre,Cuadro 2.7 de octubre 2026 y participaciones de noviembre y diciembre de 2025
+PIURA,7467,6546,7786,7683,7889,0.04272130708450517,2195231,354.7,2026,Observado + reparto mensual,Escenario de cierre,Cuadro 2.7 de octubre 2026 y participaciones de noviembre y diciembre de 2025
+PUNO,4966,4081,4920,4850,4990,-0.009262988320579923,1190370,413.3,2026,Observado + reparto mensual,Escenario de cierre,Cuadro 2.7 de octubre 2026 y participaciones de noviembre y diciembre de 2025
+SAN MARTIN,6836,5750,6900,6804,6996,0.009362200117027486,965964,714.3,2026,Observado + reparto mensual,Escenario de cierre,Cuadro 2.7 de octubre 2026 y participaciones de noviembre y diciembre de 2025
+TACNA,3024,2694,3206,3163,3248,0.06018518518518512,407996,785.8,2026,Observado + reparto mensual,Escenario de cierre,Cuadro 2.7 de octubre 2026 y participaciones de noviembre y diciembre de 2025
+TUMBES,2138,1764,2106,2077,2134,-0.014967259120673537,273604,769.7,2026,Observado + reparto mensual,Escenario de cierre,Cuadro 2.7 de octubre 2026 y participaciones de noviembre y diciembre de 2025
+UCAYALI,2567,2403,2800,2767,2833,0.09076743280093491,663630,421.9,2026,Observado + reparto mensual,Escenario de cierre,Cuadro 2.7 de octubre 2026 y participaciones de noviembre y diciembre de 2025

@@ -1,0 +1,357 @@
+{
+  "generated_at": "2026-11-10T20:47:49.549Z",
+  "results": [
+    {
+      "viewport": {
+        "name": "escritorio",
+        "width": 1440,
+        "height": 1000
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "viewChecks": [
+        {
+          "view": "panorama",
+          "visible": true,
+          "heading": "Qué ocurrió y qué podría ocurrir"
+        },
+        {
+          "view": "historico",
+          "visible": true,
+          "heading": "Estacionalidad y composición de 2025"
+        },
+        {
+          "view": "pronostico",
+          "visible": true,
+          "heading": "Pronóstico nacional con prueba temporal"
+        },
+        {
+          "view": "territorio",
+          "visible": true,
+          "heading": "Proyección anual por departamento"
+        },
+        {
+          "view": "escenarios",
+          "visible": true,
+          "heading": "Simulador de capacidad"
+        },
+        {
+          "view": "consultor",
+          "visible": true,
+          "heading": "Consultor analítico local"
+        },
+        {
+          "view": "metodologia",
+          "visible": true,
+          "heading": "Metodología, fuentes y límites"
+        }
+      ],
+      "interactiveChecks": {
+        "simulatorChanged": true,
+        "consultantAnswered": true,
+        "emptyStateShown": true,
+        "csvDownload": true,
+        "details": {
+          "staffBefore": "823",
+          "staffAfter": "871",
+          "consultantAnswer": "El escenario central estima 179,387 casos en 2026, un aumento de 5.8 % frente a 2025.",
+          "emptyState": "No hay coincidencias. Prueba con otro nombre de departamento o restablece la búsqueda.",
+          "downloadBytes": 5112
+        }
+      },
+      "checks": {
+        "duplicates": [],
+        "brokenReferences": [],
+        "unlabeledControls": [],
+        "unnamedActions": [],
+        "headings": [
+          {
+            "level": 1,
+            "text": "Panorama de la demanda atendida por los CEMF"
+          },
+          {
+            "level": 2,
+            "text": "Qué ocurrió y qué podría ocurrir"
+          },
+          {
+            "level": 3,
+            "text": "Casos atendidos por mes"
+          },
+          {
+            "level": 3,
+            "text": "Mayor volumen proyectado"
+          },
+          {
+            "level": 3,
+            "text": "Una proyección sirve para anticipar, no para decidir sola"
+          },
+          {
+            "level": 2,
+            "text": "Estacionalidad y composición de 2025"
+          },
+          {
+            "level": 3,
+            "text": "Casos nacionales por mes en 2025"
+          },
+          {
+            "level": 3,
+            "text": "Tipo de violencia"
+          },
+          {
+            "level": 3,
+            "text": "Nivel de riesgo"
+          },
+          {
+            "level": 3,
+            "text": "Hechos registrados por la PNP en SIDPOL"
+          },
+          {
+            "level": 2,
+            "text": "Pronóstico nacional con prueba temporal"
+          },
+          {
+            "level": 3,
+            "text": "Pronóstico e intervalo de referencia"
+          },
+          {
+            "level": 3,
+            "text": "Comparación de modelos"
+          },
+          {
+            "level": 3,
+            "text": "Validación temporal"
+          },
+          {
+            "level": 2,
+            "text": "Proyección anual por departamento"
+          },
+          {
+            "level": 3,
+            "text": "Volumen anual estimado"
+          },
+          {
+            "level": 2,
+            "text": "Simulador de capacidad"
+          },
+          {
+            "level": 2,
+            "text": "Consultor analítico local"
+          },
+          {
+            "level": 3,
+            "text": "Cierre estimado de 2026"
+          },
+          {
+            "level": 2,
+            "text": "Metodología, fuentes y límites"
+          },
+          {
+            "level": 3,
+            "text": "Datos reales"
+          },
+          {
+            "level": 3,
+            "text": "Preparación"
+          },
+          {
+            "level": 3,
+            "text": "Modelado"
+          },
+          {
+            "level": 3,
+            "text": "Uso responsable"
+          },
+          {
+            "level": 3,
+            "text": "Procedencia de los datos"
+          },
+          {
+            "level": 3,
+            "text": "Límites que deben explicarse en la sustentación"
+          }
+        ],
+        "horizontalOverflow": false,
+        "language": "es",
+        "skipLink": true
+      },
+      "passed": true
+    },
+    {
+      "viewport": {
+        "name": "movil",
+        "width": 390,
+        "height": 844
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "viewChecks": [
+        {
+          "view": "panorama",
+          "visible": true,
+          "heading": "Qué ocurrió y qué podría ocurrir"
+        },
+        {
+          "view": "historico",
+          "visible": true,
+          "heading": "Estacionalidad y composición de 2025"
+        },
+        {
+          "view": "pronostico",
+          "visible": true,
+          "heading": "Pronóstico nacional con prueba temporal"
+        },
+        {
+          "view": "territorio",
+          "visible": true,
+          "heading": "Proyección anual por departamento"
+        },
+        {
+          "view": "escenarios",
+          "visible": true,
+          "heading": "Simulador de capacidad"
+        },
+        {
+          "view": "consultor",
+          "visible": true,
+          "heading": "Consultor analítico local"
+        },
+        {
+          "view": "metodologia",
+          "visible": true,
+          "heading": "Metodología, fuentes y límites"
+        }
+      ],
+      "interactiveChecks": {
+        "simulatorChanged": true,
+        "consultantAnswered": true,
+        "emptyStateShown": true,
+        "csvDownload": true,
+        "details": {
+          "staffBefore": "823",
+          "staffAfter": "871",
+          "consultantAnswer": "El escenario central estima 179,387 casos en 2026, un aumento de 5.8 % frente a 2025.",
+          "emptyState": "No hay coincidencias. Prueba con otro nombre de departamento o restablece la búsqueda.",
+          "downloadBytes": 5112
+        }
+      },
+      "checks": {
+        "duplicates": [],
+        "brokenReferences": [],
+        "unlabeledControls": [],
+        "unnamedActions": [],
+        "headings": [
+          {
+            "level": 1,
+            "text": "Panorama de la demanda atendida por los CEMF"
+          },
+          {
+            "level": 2,
+            "text": "Qué ocurrió y qué podría ocurrir"
+          },
+          {
+            "level": 3,
+            "text": "Casos atendidos por mes"
+          },
+          {
+            "level": 3,
+            "text": "Mayor volumen proyectado"
+          },
+          {
+            "level": 3,
+            "text": "Una proyección sirve para anticipar, no para decidir sola"
+          },
+          {
+            "level": 2,
+            "text": "Estacionalidad y composición de 2025"
+          },
+          {
+            "level": 3,
+            "text": "Casos nacionales por mes en 2025"
+          },
+          {
+            "level": 3,
+            "text": "Tipo de violencia"
+          },
+          {
+            "level": 3,
+            "text": "Nivel de riesgo"
+          },
+          {
+            "level": 3,
+            "text": "Hechos registrados por la PNP en SIDPOL"
+          },
+          {
+            "level": 2,
+            "text": "Pronóstico nacional con prueba temporal"
+          },
+          {
+            "level": 3,
+            "text": "Pronóstico e intervalo de referencia"
+          },
+          {
+            "level": 3,
+            "text": "Comparación de modelos"
+          },
+          {
+            "level": 3,
+            "text": "Validación temporal"
+          },
+          {
+            "level": 2,
+            "text": "Proyección anual por departamento"
+          },
+          {
+            "level": 3,
+            "text": "Volumen anual estimado"
+          },
+          {
+            "level": 2,
+            "text": "Simulador de capacidad"
+          },
+          {
+            "level": 2,
+            "text": "Consultor analítico local"
+          },
+          {
+            "level": 3,
+            "text": "Cierre estimado de 2026"
+          },
+          {
+            "level": 2,
+            "text": "Metodología, fuentes y límites"
+          },
+          {
+            "level": 3,
+            "text": "Datos reales"
+          },
+          {
+            "level": 3,
+            "text": "Preparación"
+          },
+          {
+            "level": 3,
+            "text": "Modelado"
+          },
+          {
+            "level": 3,
+            "text": "Uso responsable"
+          },
+          {
+            "level": 3,
+            "text": "Procedencia de los datos"
+          },
+          {
+            "level": 3,
+            "text": "Límites que deben explicarse en la sustentación"
+          }
+        ],
+        "horizontalOverflow": false,
+        "language": "es",
+        "skipLink": true
+      },
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "target_url": "aplicacion/index.html (file://)"
+}

@@ -1,0 +1,115 @@
+{
+  "standard": "WCAG 2.x AA para texto normal",
+  "checks": [
+    {
+      "use": "texto sobre fondo",
+      "foreground": "#162033",
+      "background": "#f7f8fc",
+      "ratio": 15.36,
+      "target": 4.5,
+      "passes_aa_normal_text": true
+    },
+    {
+      "use": "texto sobre superficie",
+      "foreground": "#162033",
+      "background": "#ffffff",
+      "ratio": 16.3,
+      "target": 4.5,
+      "passes_aa_normal_text": true
+    },
+    {
+      "use": "texto secundario sobre superficie",
+      "foreground": "#4c596d",
+      "background": "#ffffff",
+      "ratio": 7.1,
+      "target": 4.5,
+      "passes_aa_normal_text": true
+    },
+    {
+      "use": "botón principal",
+      "foreground": "#ffffff",
+      "background": "#8b1e5a",
+      "ratio": 8.64,
+      "target": 4.5,
+      "passes_aa_normal_text": true
+    },
+    {
+      "use": "botón principal hover",
+      "foreground": "#ffffff",
+      "background": "#6f1547",
+      "ratio": 11.21,
+      "target": 4.5,
+      "passes_aa_normal_text": true
+    },
+    {
+      "use": "encabezado histórico",
+      "foreground": "#ffffff",
+      "background": "#314b8c",
+      "ratio": 8.35,
+      "target": 4.5,
+      "passes_aa_normal_text": true
+    },
+    {
+      "use": "encabezado de pronóstico",
+      "foreground": "#ffffff",
+      "background": "#54275e",
+      "ratio": 11.48,
+      "target": 4.5,
+      "passes_aa_normal_text": true
+    },
+    {
+      "use": "indicador de capacidad",
+      "foreground": "#ffffff",
+      "background": "#006b72",
+      "ratio": 6.28,
+      "target": 4.5,
+      "passes_aa_normal_text": true
+    },
+    {
+      "use": "variación positiva",
+      "foreground": "#a12b3a",
+      "background": "#ffffff",
+      "ratio": 7.19,
+      "target": 4.5,
+      "passes_aa_normal_text": true
+    },
+    {
+      "use": "etiqueta simulada",
+      "foreground": "#764300",
+      "background": "#fff1d6",
+      "ratio": 7.31,
+      "target": 4.5,
+      "passes_aa_normal_text": true
+    },
+    {
+      "use": "etiqueta real",
+      "foreground": "#20376f",
+      "background": "#e8edf8",
+      "ratio": 9.74,
+      "target": 4.5,
+      "passes_aa_normal_text": true
+    },
+    {
+      "use": "etiqueta pronóstico",
+      "foreground": "#54275e",
+      "background": "#f1e8f4",
+      "ratio": 9.62,
+      "target": 4.5,
+      "passes_aa_normal_text": true
+    },
+    {
+      "use": "etiqueta contextual",
+      "foreground": "#424b5c",
+      "background": "#eceff4",
+      "ratio": 7.61,
+      "target": 4.5,
+      "passes_aa_normal_text": true
+    }
+  ],
+  "passed": true,
+  "minimum_ratio": 6.28,
+  "limitations": [
+    "Evalúa combinaciones declaradas; no sustituye la inspección de estados, degradados o superposiciones en navegador.",
+    "El tamaño, peso y antialiasing final deben confirmarse visualmente."
+  ]
+}

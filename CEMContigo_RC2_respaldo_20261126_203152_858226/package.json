@@ -1,0 +1,12 @@
+{
+  "name": "cemcontigo-browser-qa",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Dependencia opcional para la auditoría reproducible del frontend.",
+  "scripts": {
+    "audit:browser": "node pruebas/auditar_frontend_navegador.js"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}
